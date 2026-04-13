@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artisan Pantry - Digital Storefront</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#007146",
+                        "primary-container": "#0052ff",
+                        "on-primary-container": "#dfe3ff",
+                        "surface-bright": "#f8f9fa",
+                        "outline": "#737688",
+                        "tertiary-fixed": "#ffdbd2",
+                        "tertiary-container": "#bf3003",
+                        "on-secondary-fixed-variant": "#005231",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#b7c4ff",
+                        "primary-fixed-dim": "#b7c4ff",
+                        "primary-fixed": "#dde1ff",
+                        "on-primary-fixed": "#001452",
+                        "on-background": "#191c1d",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#59fead",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface": "#f8f9fa",
+                        "on-tertiary-container": "#ffddd5",
+                        "inverse-surface": "#2e3132",
+                        "secondary-fixed-dim": "#31e193",
+                        "surface-tint": "#004ced",
+                        "surface-dim": "#d9dadb",
+                        "tertiary-fixed-dim": "#ffb4a1",
+                        "on-error-container": "#93000a",
+                        "on-primary-fixed-variant": "#0038b6",
+                        "on-secondary-fixed": "#002111",
+                        "outline-variant": "#c3c5d9",
+                        "on-tertiary-fixed-variant": "#891e00",
+                        "surface-container-highest": "#e1e3e4",
+                        "secondary-container": "#56fbab",
+                        "on-surface-variant": "#434656",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "tertiary": "#952200",
+                        "surface-variant": "#e1e3e4",
+                        "background": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-container": "#edeeef",
+                        "on-tertiary-fixed": "#3c0800",
+                        "on-surface": "#191c1d",
+                        "surface-container-high": "#e7e8e9",
+                        "primary": "#003ec7",
+                        "secondary": "#006d43",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.25rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        /* Haptic-like feedback animation */
+        @keyframes haptic-scale {
+            0% { transform: scale(1); }
+            50% { transform: scale(0.92); }
+            100% { transform: scale(1); }
+        }
+        .haptic-feedback:active {
+            animation: haptic-scale 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top AppBar -->
+<header class="bg-[#f8f9fa] dark:bg-gray-900 sticky top-0 z-50 w-full px-6 py-4">
+<div class="flex items-center justify-between max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#0052FF]" data-icon="store">store</span>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-xl tracking-tight text-[#191c1d]">Velocity Ledger Shop</h1>
+</div>
+<button class="p-2 rounded-full hover:bg-[#e7e8e9] transition-colors haptic-feedback">
+<span class="material-symbols-outlined text-[#434656]" data-icon="search">search</span>
+</button>
+</div>
+</header>
+<main class="pb-40">
+<!-- Shop Banner & Info -->
+<section class="px-4 py-4">
+<div class="relative h-44 w-full overflow-hidden rounded-2xl bg-surface-container-low shadow-sm">
+<img alt="high-end local gourmet grocery store interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUW2wkJtwCr3gccg6WMvUOYMyosQus-Q9Spue_8R7zTMlg3jzQW3bVVFCh2dwgbM2iONM8IYl1kURvFoFr7t8fn2q9Yv5rQbWFr5F8Z1AQ5-E6IxqksOBEag1DR69vrrTPcMEN9M4Gp6EzRmRzvyS5-5npad9O_IFGy3BmWWAShPjB-rPzBwch8o42kF1RT8tbvBNj2jL-J083rSlMLdcGDZlREotceuc9JfZ-obMfkL5mCy-jznJ-YQOUYSj0fvlAgwHZ8SnPNYE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 to-transparent"></div>
+<div class="absolute bottom-4 left-4 text-white">
+<h2 class="font-headline font-extrabold text-2xl tracking-tight">Artisan Pantry</h2>
+<div class="flex items-center gap-2 mt-1 text-xs font-semibold">
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded text-[10px] uppercase font-bold tracking-wider">Open</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span>4.8</span>
+</div>
+<span class="opacity-80">•</span>
+<span>200m away</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Sticky Thumb-Friendly Category Navigation -->
+<nav class="sticky top-[68px] z-40 bg-surface/90 backdrop-blur-md py-3 border-b border-outline-variant/30">
+<div class="flex overflow-x-auto gap-2 px-4 no-scrollbar">
+<button class="flex-none px-5 py-2 rounded-full bg-primary text-white text-xs font-bold tracking-wide shadow-md shadow-primary/20 haptic-feedback">All Items</button>
+<button class="flex-none px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-bold tracking-wide haptic-feedback">Bakery</button>
+<button class="flex-none px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-bold tracking-wide haptic-feedback">Dairy</button>
+<button class="flex-none px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-bold tracking-wide haptic-feedback">Beverages</button>
+<button class="flex-none px-5 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-bold tracking-wide haptic-feedback">Gourmet</button>
+</div>
+</nav>
+<!-- Exclusive Deals -->
+<section class="py-4">
+<div class="flex items-center justify-between px-4 mb-4">
+<h3 class="font-headline font-bold text-lg text-on-surface">Exclusive Deals</h3>
+<span class="text-primary font-bold text-xs uppercase tracking-widest">See All</span>
+</div>
+<div class="flex overflow-x-auto gap-4 px-4 no-scrollbar">
+<!-- Deal Card 1 -->
+<div class="flex-none w-44 bg-surface-container-lowest rounded-2xl p-3 shadow-sm border border-outline-variant/10">
+<div class="aspect-square rounded-xl bg-surface-container-low mb-3 overflow-hidden">
+<img alt="strawberries" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3y0Zf6iAS48yu5RDC3Tihlwj2qogyHVbLdeEE49h2aLibsDbj2E-P5z70CaHpuDvtP3yZKbmcqAf4F5ZbV9b8WbjI_htsxYw0EiMb4pMv8WHByepWIE5VcAxE1mvdIQCbGTGwBxEqDr2jBblZAL2Ba1mA3l4I2jYmhzNss7-bLbdibrwNomb90gNHm2csJIzybYJgfnsO-xz5LkQFl7N9TDrhrqSBpVwAfrY4_dmkSHlETm1YmGaMrhoTmQlJH7U5mrrMWNixmm4"/>
+</div>
+<p class="text-xs font-medium text-on-surface-variant mb-3 line-clamp-1">Organic Strawberries</p>
+<div class="flex items-center justify-between">
+<div>
+<span class="block text-[10px] text-outline line-through">₹120</span>
+<span class="text-lg font-headline font-extrabold text-on-surface">₹89</span>
+</div>
+<button class="w-9 h-9 rounded-xl bg-primary text-white flex items-center justify-center haptic-feedback shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-xl" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Deal Card 2 -->
+<div class="flex-none w-44 bg-surface-container-lowest rounded-2xl p-3 shadow-sm border border-outline-variant/10">
+<div class="aspect-square rounded-xl bg-surface-container-low mb-3 overflow-hidden">
+<img alt="sourdough" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq3dbP5Btag0Ggv82J8XsGpVMV0GkhwouF5zzAE3DNDUSymqNuYzlL0sD0a549HtyZ-_KUhyCrCb9YMdIWyxpoQBau8I1aOpQ7A1XDkrH9ZZX6O5zJIGrBiX3dDzBfDnbLQPr-mbW7_zSr_ckbsHF6TRd1lP-K71JgFvw81vBTlbNPnhKAfXDE-2A3m8WjXLkaNVaSEGouRDlpHwC0m-U8sCalF_hf-YAqVGJ3eWFAH1-aO2ED8mBUVTBCvZQQnKYCvd8wYw07F94"/>
+</div>
+<p class="text-xs font-medium text-on-surface-variant mb-3 line-clamp-1">Artisan Sourdough</p>
+<div class="flex items-center justify-between">
+<div>
+<span class="block text-[10px] text-outline line-through">₹150</span>
+<span class="text-lg font-headline font-extrabold text-on-surface">₹110</span>
+</div>
+<button class="w-9 h-9 rounded-xl bg-primary text-white flex items-center justify-center haptic-feedback shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-xl" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Now -->
+<section class="py-6 bg-surface-container-low/50 mt-4">
+<div class="px-4 mb-4">
+<h3 class="font-headline font-bold text-lg text-on-surface">Trending Now</h3>
+<p class="text-xs text-on-surface-variant">Top picks from your neighborhood</p>
+</div>
+<div class="grid grid-cols-2 gap-4 px-4">
+<!-- Trending Item 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-3 flex flex-col gap-2 shadow-sm">
+<div class="aspect-square rounded-xl bg-surface-container overflow-hidden">
+<img alt="honey" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSnH-1CADivyaW0GIbNwOqL6nWrTbXQJ-IMKNo8hriCPxDFFxADwc0onEDcTAozI3U5XjI02rmosRP9SXJqD8CTIWcuu4zxtsBj11vVrKFtNm12XB0S769rXyils_QslynXIGfDwVYtQ3AOeb7d6ZwCcpOIzM2kmeUgBPwNos_VTPFxOJst1KBLDiZbToBUteGWIhj5C9lovZnjEOwhtoVmVp8qLaTpFkWQQ-9H_9HrtWmYqR7nulwDx_7v8kheG7evW1b7Pu-zYU"/>
+</div>
+<div>
+<p class="text-xs font-medium text-on-surface-variant line-clamp-1">Wildflower Honey, 350g</p>
+<div class="flex items-center justify-between mt-2">
+<span class="text-lg font-headline font-extrabold text-on-surface">₹245</span>
+<div class="flex items-center bg-primary text-white rounded-xl px-1.5 py-1 gap-2 shadow-md">
+<span class="material-symbols-outlined text-base cursor-pointer haptic-feedback" data-icon="remove">remove</span>
+<span class="text-xs font-bold w-3 text-center">1</span>
+<span class="material-symbols-outlined text-base cursor-pointer haptic-feedback" data-icon="add">add</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Trending Item 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-3 flex flex-col gap-2 shadow-sm">
+<div class="aspect-square rounded-xl bg-surface-container overflow-hidden">
+<img alt="cheese" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHXLhlnmdgLzpBggUo2JhUUiXQpAMP9RXnwJUjFjXSxNO1rA3j2Fw9tGQ5i_xsz4aVSgPoKWoXEDzpJ7I6dGz53THsLJlg3TVRoBMJr4relky-uovKQbIl9Nd3tzjdZ00rmQwr13UV2BBJX560wmn5vviug76IylF-93MZl8yKvEwEsshxvquQlXSbb6O6WZuzDHfZu4fxVXxVvzu2CQH4_k23FKXmb9s_kDNtvkVpWymLK4E28iMPWBumi3iF5pOJsA9QnL7MEO0"/>
+</div>
+<div>
+<p class="text-xs font-medium text-on-surface-variant line-clamp-1">Aged Cheddar, 200g</p>
+<div class="flex items-center justify-between mt-2">
+<span class="text-lg font-headline font-extrabold text-on-surface">₹320</span>
+<button class="bg-primary text-white text-[11px] font-bold py-1.5 px-4 rounded-xl shadow-md haptic-feedback">ADD</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- All Products - Categorized -->
+<section class="py-6">
+<div class="px-4 mb-4">
+<h3 class="font-headline font-bold text-lg text-on-surface">Shop By Category</h3>
+</div>
+<!-- Category: Bakery -->
+<div class="mb-8">
+<div class="px-4 flex items-center gap-2 mb-4">
+<span class="w-1.5 h-6 bg-primary rounded-full"></span>
+<h4 class="font-headline font-semibold text-md">Bakery &amp; Patisserie</h4>
+</div>
+<div class="space-y-4 px-4">
+<div class="flex gap-4 p-3 items-center bg-surface-container-low rounded-2xl border border-outline-variant/10">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 bg-surface-container-highest">
+<img alt="baguette" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlY-C8FeU1gvYONgBkYh4ekBZYixnYxwXTvOvkK9nyUDCOwlmu8Ai2oVtnbMkC0QN44LnRqLnuGW0V89PfymBCFPVyiEu-_ljobOpqCqAVvO0FYkNWOW3rM2Gcvfi1Z2qGjA-1y3GlEbYPC97Jh7B93VzgmVr5d356DCJn-bEkv-qPMgOZLMJKVrz60AYKBvF9EwyCDd3WGGoX4YgRlMBTvUMy7hp7AAft7hTjb00LE-DX6RWvY7HUbsGwjBWxIRQIxzLCVgFqYmg"/>
+</div>
+<div class="flex-grow">
+<h5 class="text-sm font-semibold mb-0.5">French Baguette</h5>
+<p class="text-[11px] text-on-surface-variant">Handcrafted, 1 unit</p>
+<div class="mt-2 flex items-center justify-between">
+<p class="text-base font-headline font-extrabold text-on-surface">₹85</p>
+<div class="flex items-center bg-primary text-white rounded-xl px-1.5 py-1 gap-3 shadow-sm">
+<span class="material-symbols-outlined text-sm haptic-feedback cursor-pointer" data-icon="remove">remove</span>
+<span class="text-xs font-bold">2</span>
+<span class="material-symbols-outlined text-sm haptic-feedback cursor-pointer" data-icon="add">add</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-4 p-3 items-center bg-surface-container-low rounded-2xl border border-outline-variant/10">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 bg-surface-container-highest">
+<img alt="croissant" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnn4v3IPcx0ug-FHRqCiB724QiEnRUh6MZiZ0ka_a-ch7wunYDGBqzlZcRwrkUwmOTNK6XfEyEmzmk56ZBwcKD6hA4pH_Cj7JDC4a4psAB-075oLnD-cZKR7PQ6YhblAziVW_QhOiX4NWvzDkdCSVutIv_xbMeKxtmIYH-cCGvaojCOAkG2cQ_vaBQ5m6DgsGBRoWKJWo7PTOU_k3NDSDaOWCE1A0Xdmk7WsEaEmpfSdghCQebt8rTrlr65jJYK7y6I1GwUxASjsI"/>
+</div>
+<div class="flex-grow">
+<h5 class="text-sm font-semibold mb-0.5">Butter Croissant</h5>
+<p class="text-[11px] text-on-surface-variant">Flaky &amp; Fresh, 1 pc</p>
+<div class="mt-2 flex items-center justify-between">
+<p class="text-base font-headline font-extrabold text-on-surface">₹120</p>
+<button class="bg-primary text-white text-[11px] font-bold py-1.5 px-4 rounded-xl shadow-md haptic-feedback">ADD</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Category: Dairy -->
+<div class="mb-8">
+<div class="px-4 flex items-center gap-2 mb-4">
+<span class="w-1.5 h-6 bg-secondary rounded-full"></span>
+<h4 class="font-headline font-semibold text-md">Dairy &amp; Farm Fresh</h4>
+</div>
+<div class="space-y-4 px-4">
+<div class="flex gap-4 p-3 items-center bg-surface-container-low rounded-2xl border border-outline-variant/10">
+<div class="w-20 h-20 rounded-xl overflow-hidden flex-shrink-0 bg-surface-container-highest">
+<img alt="milk" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABwfzmJ1T5nC9w_OfF9fXLRvhGnestKnlj_M3mYlnuejmL6N0vUOt5D9apJ1EAytlb-G8QtClF8dHCKYl9rYZPS2_SR0O15Y7US8mye06VLWP71vvDYRk1C6NNLpwtgtO63Fs0d-2o8bw_KFhrgkdtO25yBqrtBAfi2ptghFcH6VahHVHyQAMm1mz71LPSp9XdqLGXrRsyu9l9eLiuJzlMa2GYPMZJil_J8Ppq7TddK2YT4XlyNb8a_bZXJMofRaQQznaVbSwHKj0"/>
+</div>
+<div class="flex-grow">
+<h5 class="text-sm font-semibold mb-0.5">A2 Cow Milk</h5>
+<p class="text-[11px] text-on-surface-variant">Farm fresh, 1L</p>
+<div class="mt-2 flex items-center justify-between">
+<p class="text-base font-headline font-extrabold text-on-surface">₹110</p>
+<button class="bg-primary text-white text-[11px] font-bold py-1.5 px-4 rounded-xl shadow-md haptic-feedback">ADD</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Dynamic Sticky Cart Bar -->
+<div class="fixed bottom-20 left-4 right-4 z-50 transition-all duration-300 transform">
+<div class="bg-primary text-white p-1 rounded-2xl shadow-[0_12px_40px_rgba(0,62,199,0.4)] overflow-hidden">
+<!-- Briefly show last added item (animated indicator) -->
+<div class="flex items-center justify-between px-4 py-3 bg-white/10 backdrop-blur-md rounded-xl">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="bg-white text-primary w-10 h-10 rounded-xl flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-xl" data-icon="shopping_basket">shopping_basket</span>
+</div>
+<span class="absolute -top-1 -right-1 bg-secondary text-white text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full border-2 border-primary">3</span>
+</div>
+<div>
+<p class="text-[10px] font-bold uppercase tracking-widest opacity-70 leading-none mb-1">Subtotal</p>
+<p class="text-lg font-headline font-extrabold leading-none">₹450</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="hidden sm:flex flex-col items-end mr-2 animate-pulse">
+<p class="text-[9px] font-bold uppercase tracking-tighter opacity-70">Added</p>
+<p class="text-[11px] font-semibold truncate max-w-[80px]">Baguette x 2</p>
+</div>
+<button class="flex items-center gap-2 bg-white text-primary px-5 py-2.5 rounded-xl font-bold text-sm haptic-feedback">
+                        Checkout
+                        <span class="material-symbols-outlined text-base" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<nav class="bg-white/95 dark:bg-gray-950/95 backdrop-blur-xl fixed bottom-0 w-full z-50 rounded-t-[2.5rem] shadow-[0_-10px_40px_rgba(0,0,0,0.08)] border-t border-outline-variant/10">
+<div class="flex justify-around items-center px-4 py-4 w-full">
+<div class="flex flex-col items-center justify-center text-primary haptic-feedback">
+<span class="material-symbols-outlined text-2xl" data-icon="grid_view" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Shop</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant/60 haptic-feedback">
+<span class="material-symbols-outlined text-2xl" data-icon="local_fire_department">local_fire_department</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Hot</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant/60 haptic-feedback">
+<span class="material-symbols-outlined text-2xl" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Cart</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant/60 haptic-feedback">
+<span class="material-symbols-outlined text-2xl" data-icon="person">person</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-wider mt-1">Me</span>
+</div>
+</div>
+</nav>
+</body></html>
